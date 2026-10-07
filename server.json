@@ -6,12 +6,12 @@
     "url": "https://github.com/amorphous-one/amorphous-plugin",
     "source": "github"
   },
-  "version": "0.1.3",
+  "version": "0.1.4",
   "packages": [
     {
       "registryType": "npm",
       "identifier": "amorphous-cli",
-      "version": "0.1.3",
+      "version": "0.1.4",
       "transport": {
         "type": "stdio"
       }
