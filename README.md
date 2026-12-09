@@ -6,17 +6,13 @@ This plugin adds the Amorphous skill and connects the remote MCP server at `http
 
 ## Install
 
-Claude Code:
-
-```bash
-claude plugin marketplace add amorphous-one/amorphous-plugin
-claude plugin install amorphous@amorphous
-```
-
-Any coding agent (installs the skill and connects the MCP server for Claude Code, Codex, Gemini CLI and Cursor):
-
-```bash
-npx --yes amorphous-cli@latest setup
-```
+| Client | Install |
+|---|---|
+| Claude Code | `claude plugin marketplace add amorphous-one/amorphous-plugin && claude plugin install amorphous@amorphous` |
+| Codex | `codex plugin marketplace add amorphous-one/amorphous-plugin && codex plugin add amorphous@amorphous` |
+| Gemini CLI | `gemini extensions install https://github.com/amorphous-one/amorphous-plugin` |
+| Antigravity | `git clone https://github.com/amorphous-one/amorphous-plugin && agy plugin install ./amorphous-plugin` |
+| Grok Build (Cursor) | `git clone https://github.com/amorphous-one/amorphous-plugin ~/.cursor/plugins/local/amorphous` |
+| Any coding agent | `npx --yes amorphous-cli@latest setup` |
 
 Chat apps: add `https://amorphous.one/mcp` as a custom connector.

@@ -1,0 +1,21 @@
+{
+  "name": "amorphous",
+  "interface": {
+    "displayName": "Amorphous"
+  },
+  "plugins": [
+    {
+      "name": "amorphous",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "description": "Make and reshape abstracts on Amorphous with your own agent.",
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

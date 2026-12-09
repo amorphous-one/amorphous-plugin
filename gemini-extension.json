@@ -1,0 +1,10 @@
+{
+  "name": "amorphous",
+  "version": "0.3.0",
+  "description": "Make and reshape abstracts on Amorphous with your own agent.",
+  "mcpServers": {
+    "amorphous": {
+      "httpUrl": "https://amorphous.one/mcp"
+    }
+  }
+}
