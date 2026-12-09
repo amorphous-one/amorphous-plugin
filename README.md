@@ -10,6 +10,8 @@ This plugin adds the Amorphous skill and connects the remote MCP server at `http
 |---|---|
 | Claude Code | `claude plugin marketplace add amorphous-one/amorphous-plugin && claude plugin install amorphous@amorphous` |
 | Codex | `codex plugin marketplace add amorphous-one/amorphous-plugin && codex plugin add amorphous@amorphous` |
+| GitHub Copilot CLI | `copilot plugin marketplace add amorphous-one/amorphous-plugin && copilot plugin install amorphous@amorphous` |
+| VS Code | Open `vscode://chat-plugin/install?source=amorphous-one%2Famorphous-plugin&plugin=amorphous` |
 | Gemini CLI | `gemini extensions install https://github.com/amorphous-one/amorphous-plugin` |
 | Antigravity | `git clone https://github.com/amorphous-one/amorphous-plugin && agy plugin install ./amorphous-plugin` |
 | Grok Build (Cursor) | `git clone https://github.com/amorphous-one/amorphous-plugin ~/.cursor/plugins/local/amorphous` |
