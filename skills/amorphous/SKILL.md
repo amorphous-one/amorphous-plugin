@@ -112,7 +112,7 @@ Give each app a visual direction drawn from its purpose and audience; avoid defa
 
 If this host has the Amorphous MCP connector, see **MCP connector** at the end; for file edits and local preview, follow the CLI path below. Run commands as `npx --yes amorphous-cli@latest <command>`; this uses the latest CLI without a global install. The published CLI uses Amorphous production and ignores project `.env` files. Set `AMORPHOUS_ROOT` to the repo root only when the person explicitly wants local settings. Examples below abbreviate the prefix as `amorphous-cli`.
 
-`setup` installs or updates the skill in user-level agent folders (Claude Code, Codex, and Cursor), not in the current project. Ask the person first and run it only when they agree. If a command prints `Run: npx --yes amorphous-cli@latest setup`, tell the person it would update the Amorphous skill in those folders; run it only if they agree, then repeat the command.
+`setup` installs or updates the skill in user-level agent folders (Claude Code, Codex, and Cursor), not in the current project. Run it only after the person agrees. If a command prints `Run: npx --yes amorphous-cli@latest setup`, ask them first, then repeat the command.
 
 Before `list`, `search`, or `context`, run `amorphous-cli login` and finish sign-in in the browser. If any command says you are not signed in, run login and retry. Never ask for their email or sign-in code.
 
