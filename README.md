@@ -17,4 +17,6 @@ This plugin adds the Amorphous skill and connects the remote MCP server at `http
 | Grok Build (Cursor) | `git clone https://github.com/amorphous-one/amorphous-plugin ~/.cursor/plugins/local/amorphous` |
 | Any coding agent | `npx --yes amorphous-cli@latest setup` |
 
+The CLI's `setup` command adds or updates the Amorphous skill in your Claude Code, Codex and Cursor folders. The skill asks you before it runs `setup`.
+
 Chat apps: add `https://amorphous.one/mcp` as a custom connector.
