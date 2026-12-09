@@ -11,6 +11,9 @@
   },
   "homepage": "https://amorphous.one",
   "privacyPolicyUrl": "https://amorphous.one/privacy",
+  "termsOfServiceUrl": "https://amorphous.one/terms",
+  "supportUrl": "https://amorphous.one/support",
+  "documentationUrl": "https://amorphous.one/docs",
   "repository": "https://github.com/amorphous-one/amorphous-plugin",
   "keywords": [
     "amorphous",
