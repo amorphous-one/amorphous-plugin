@@ -1,0 +1,20 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "amorphous",
+  "version": "0.4.0",
+  "description": "Make and reshape abstracts on Amorphous with your own agent.",
+  "author": {
+    "name": "Amorphous",
+    "email": "hello@amorphous.one",
+    "url": "https://amorphous.one"
+  },
+  "homepage": "https://amorphous.one",
+  "repository": "https://github.com/amorphous-one/amorphous-plugin",
+  "license": "LicenseRef-Amorphous-All-Rights-Reserved",
+  "keywords": [
+    "amorphous",
+    "mcp",
+    "apps",
+    "collaboration"
+  ]
+}
