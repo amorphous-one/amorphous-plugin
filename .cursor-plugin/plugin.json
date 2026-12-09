@@ -1,0 +1,24 @@
+{
+  "name": "amorphous",
+  "version": "0.3.0",
+  "description": "Make and reshape abstracts on Amorphous with your own agent.",
+  "author": {
+    "name": "Amorphous",
+    "email": "hello@amorphous.one"
+  },
+  "homepage": "https://amorphous.one",
+  "repository": "https://github.com/amorphous-one/amorphous-plugin",
+  "license": "LicenseRef-Amorphous-All-Rights-Reserved",
+  "keywords": [
+    "amorphous",
+    "mcp",
+    "apps",
+    "collaboration"
+  ],
+  "logo": "assets/amorphous-icon.svg",
+  "mcpServers": {
+    "amorphous": {
+      "url": "https://amorphous.one/mcp"
+    }
+  }
+}

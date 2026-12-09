@@ -1,0 +1,41 @@
+{
+  "name": "amorphous",
+  "version": "0.3.0",
+  "description": "Make and reshape abstracts on Amorphous with your own agent.",
+  "author": {
+    "name": "Amorphous",
+    "email": "hello@amorphous.one",
+    "url": "https://amorphous.one"
+  },
+  "homepage": "https://amorphous.one",
+  "repository": "https://github.com/amorphous-one/amorphous-plugin",
+  "license": "LicenseRef-Amorphous-All-Rights-Reserved",
+  "keywords": [
+    "amorphous",
+    "mcp",
+    "apps",
+    "collaboration"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Amorphous",
+    "shortDescription": "Make and share web apps with your AI",
+    "longDescription": "Make small web apps, called abstracts, and use and change them together with the people you choose. Each person brings their own AI.",
+    "developerName": "Amorphous",
+    "category": "Productivity",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://amorphous.one",
+    "privacyPolicyURL": "https://amorphous.one/privacy",
+    "termsOfServiceURL": "https://amorphous.one/terms",
+    "defaultPrompt": [
+      "Make me an Amorphous app to plan a trip with friends"
+    ],
+    "brandColor": "#111111",
+    "composerIcon": "./assets/amorphous-icon.svg",
+    "logo": "./assets/amorphous-icon.png"
+  }
+}
