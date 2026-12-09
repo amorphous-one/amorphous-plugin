@@ -10,6 +10,7 @@
     "url": "https://amorphous.one"
   },
   "homepage": "https://amorphous.one",
+  "privacyPolicyUrl": "https://amorphous.one/privacy",
   "repository": "https://github.com/amorphous-one/amorphous-plugin",
   "keywords": [
     "amorphous",
