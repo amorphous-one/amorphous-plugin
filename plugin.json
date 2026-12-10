@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "amorphous",
-  "version": "0.4.1",
+  "version": "0.4.2",
   "description": "Make and reshape abstracts on Amorphous with your own agent.",
   "author": {
     "name": "Amorphous",
