@@ -4,13 +4,20 @@ This plugin teaches Claude how to use the Amorphous connector. [Amorphous](https
 
 ## What this plugin runs, sends and fetches
 
-1. It contains one skill and nothing else: no hooks, no MCP server configuration, no scripts and no commands.
-2. The skill works through the Amorphous connector, which you add and sign in to separately. The connector's privacy policy is at https://amorphous.one/privacy.
-3. The plugin itself sends nothing, fetches nothing and reads no files, keys or tokens from your machine.
+1. It contains one skill and one remote MCP server, `https://amorphous.one/mcp`. It has no hooks, no local server, no scripts and no commands.
+2. The first time you use it, you sign in to Amorphous in your browser with OAuth and approve the connection. You can disconnect it at any time in Amorphous settings.
+3. Claude then sends that server only the requests you make, such as app names, records, app files and the email addresses you invite. The [privacy policy](https://amorphous.one/privacy) says how Amorphous stores them.
+4. The plugin reads no files, keys or tokens from your machine.
+
+## The server's tools
+
+1. Read only: `list_apps`, `open_app`, `get_app`, `get_app_activity`, `get_approval`, `get_build_guide`, `read_app_data`.
+2. Writes: `create_app`, `save_app`, `change_app_data`, `add_comment`, `invite_people`, `update_app_settings`, `update_version`, `save_guide`, `preview_change`, `propose_change`, `review_change`, `vote_change`, `delete_app`, `restore_app`.
+3. Changes other people would see, and deletions, can wait for your approval in Amorphous before they run.
 
 ## Use
 
-1. Add the Amorphous connector in Claude and sign in to Amorphous.
+1. Install the plugin and sign in to Amorphous when Claude asks.
 2. Ask Claude things like "make a chore chart for two kids" or "what's still open on my shared to-do list?".
 
 Documentation: https://amorphous.one/docs · Support: https://amorphous.one/support · Terms: https://amorphous.one/terms
