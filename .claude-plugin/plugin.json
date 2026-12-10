@@ -1,0 +1,24 @@
+{
+  "name": "amorphous",
+  "displayName": "Amorphous",
+  "description": "Make and change small shared apps in Amorphous through the Amorphous connector.",
+  "version": "0.5.0",
+  "license": "LicenseRef-Amorphous-All-Rights-Reserved",
+  "author": {
+    "name": "Amorphous",
+    "email": "hello@amorphous.one",
+    "url": "https://amorphous.one"
+  },
+  "homepage": "https://amorphous.one",
+  "privacyPolicyUrl": "https://amorphous.one/privacy",
+  "termsOfServiceUrl": "https://amorphous.one/terms",
+  "supportUrl": "https://amorphous.one/support",
+  "documentationUrl": "https://amorphous.one/docs",
+  "repository": "https://github.com/amorphous-one/amorphous-plugin",
+  "keywords": [
+    "amorphous",
+    "mcp",
+    "apps",
+    "collaboration"
+  ]
+}
