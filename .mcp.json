@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "amorphous": {
+      "type": "http",
+      "url": "https://amorphous.one/mcp"
+    }
+  }
+}
