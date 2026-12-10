@@ -2,7 +2,7 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "amorphous",
   "displayName": "Amorphous",
-  "version": "0.4.3",
+  "version": "0.4.4",
   "description": "Make and reshape abstracts on Amorphous with your own agent.",
   "logo": "assets/amorphous-icon.png",
   "suggestedPrompts": [
