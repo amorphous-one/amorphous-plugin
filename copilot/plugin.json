@@ -1,0 +1,23 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "amorphous",
+  "version": "1.0.0",
+  "description": "Turn this repo's issues, prototypes, feedback and retros into live apps your team shares on Amorphous.",
+  "author": {
+    "name": "Amorphous",
+    "email": "hello@amorphous.one",
+    "url": "https://amorphous.one"
+  },
+  "homepage": "https://amorphous.one",
+  "repository": "https://github.com/amorphous-one/amorphous-plugin",
+  "license": "LicenseRef-Amorphous-All-Rights-Reserved",
+  "keywords": [
+    "amorphous",
+    "mcp",
+    "github-issues",
+    "prototype",
+    "feedback",
+    "retrospective",
+    "collaboration"
+  ]
+}
