@@ -10,7 +10,7 @@
         "source": "local",
         "path": "./"
       },
-      "description": "Make and reshape abstracts on Amorphous with your own agent.",
+      "description": "Make an app with the AI you already use, share the link, and change it together.",
       "policy": {
         "installation": "AVAILABLE",
         "authentication": "ON_INSTALL"

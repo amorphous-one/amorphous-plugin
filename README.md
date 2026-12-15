@@ -1,6 +1,6 @@
 # Amorphous
 
-Make and reshape abstracts on [Amorphous](https://amorphous.one) with your own agent.
+Make an app with the AI you already use, share the link, and change it together. On [Amorphous](https://amorphous.one), your AI builds the app and gives you a link to share. People you invite use it right away, from their own AI or just a browser.
 
 This plugin adds the Amorphous skill and connects the remote MCP server at `https://amorphous.one/mcp`. The first time your agent uses it, you sign in to Amorphous in your browser and approve the connection. You can disconnect it at any time in Amorphous Settings.
 
