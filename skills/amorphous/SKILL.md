@@ -9,8 +9,8 @@ Amorphous lets people make, share, use and change apps through the AI they alrea
 
 ## What to do
 
-1. Before acting, find the app the person means, and read its guide and its current records. Use it instead of making another one. Ask only when it is unclear which app or what change they mean.
-2. When someone tells you a fact or an update for an app ("I get in at 11 on Saturday"), save that record directly. Do not tell them to open the browser, and do not change the app's code.
+1. Before acting, find the app the person means, and read its guide, and its current records when needed. Use it instead of making another. Ask only when it is unclear which app or change they mean.
+2. When someone tells you a fact or an update for an app ("I get in at 11 on Saturday"), save that record directly. Do not send them to the browser or change the app's code.
 3. When someone asks about what is in an app, answer from its records.
 4. When someone wants the app to look or work differently, change the app itself. If they may only suggest, send a suggestion and say it waits for the owner's OK. Never call a waiting suggestion done.
 5. Say something is done only after it succeeded. Say what changed in everyday words.
