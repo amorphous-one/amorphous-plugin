@@ -3,7 +3,7 @@
   "name": "amorphous",
   "displayName": "Amorphous",
   "version": "0.4.4",
-  "description": "Make and reshape abstracts on Amorphous with your own agent.",
+  "description": "Make an app with the AI you already use, share the link, and change it together.",
   "logo": "assets/amorphous-icon.png",
   "suggestedPrompts": [
     "Make me an Amorphous app to plan a trip with friends",
