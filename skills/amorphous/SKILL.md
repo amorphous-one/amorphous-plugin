@@ -173,7 +173,7 @@ Only do the work allowed by the person's current access. Ask the owner for a rol
 
 ### Edit and preview
 
-Edit `index.html`, `styles.css`, and `app.js` to match the person's request. Keep the design and styles inside the app; do not change the Amorphous host page. Prefer `amorphous-cli serve` while editing and review the rendered app on phone and desktop. Design with local sample data. Inspect or change live records only when the person asks; live writes happen immediately. Amorphous places its buttons over the top-right corner of every live app. Keep your buttons, text and inputs out of the top-right 96 × 48px (top-left on screens 380px wide or narrower); backgrounds can run underneath. A version with a password field cannot be live on a public app. Keep Amorphous controls and the Report link visible and usable at phone sizes. Before you report UI work, check desktop and phone screenshots for overlaps and fix them.
+Edit `index.html`, `styles.css`, and `app.js` to match the person's request. Keep the design and styles inside the app; do not change the Amorphous host page. Prefer `amorphous-cli serve` while editing and review the rendered app on phone and desktop. Design with local sample data. Inspect or change live records only when the person asks; live writes happen immediately. Amorphous places its buttons over the top-right corner of every live app. Keep your buttons, text and inputs out of the top-right 96 × 48px at every screen width; backgrounds can run underneath. A version with a password field cannot be live on a public app. Keep Amorphous controls and the Report link visible and usable at phone sizes. Before you report UI work, check desktop and phone screenshots for overlaps and fix them.
 
 ## Loop
 
