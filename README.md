@@ -4,6 +4,20 @@ Make an app with the AI you already use, share the link, and change it together.
 
 This plugin adds the Amorphous skill and connects the remote MCP server at `https://amorphous.one/mcp`. The first time your agent uses it, you sign in to Amorphous in your browser and approve the connection. You can disconnect it at any time in Amorphous Settings.
 
+## From your terminal
+
+Ask the coding agent you already use, such as Codex, OpenCode or Claude Code:
+
+> Look at what's left to do in this project and make an Amorphous list Sam and I can both work from.
+
+It reads your project, builds the list as an app and gives you a link. Only you can open it until you invite people or share it by link. Sign-in is built in.
+
+When something is finished, tell your agent: "I finished the login page." It ticks the job off. Sam can do the same from their own agent, or in a browser.
+
+You choose what each person can do: view the app, use it, or edit it. People who use it can also suggest changes, which wait for your OK. Only people you make editors can change the app itself.
+
+See one OpenCode made this way, after a few follow-up requests: https://amorphous.one/pb9pfqskng
+
 ## Install
 
 | Client | Install |
