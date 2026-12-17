@@ -1,6 +1,6 @@
 # Amorphous
 
-Make an app with the AI you already use, share the link, and change it together. On [Amorphous](https://amorphous.one), your AI builds the app and gives you a link to share. People you invite use it right away, from their own AI or just a browser.
+Make apps with the AI you already use, share them by link, and change them together. On [Amorphous](https://amorphous.one), your AI makes apps for you, each with its own link to share. People you invite use them right away, from their own AI or just a browser. Amorphous calls these apps abstracts, and you can have many.
 
 This plugin adds the Amorphous skill and connects the remote MCP server at `https://amorphous.one/mcp`. The first time your agent uses it, you sign in to Amorphous in your browser and approve the connection. You can disconnect it at any time in Amorphous Settings.
 
@@ -10,11 +10,11 @@ Ask the coding agent you already use, such as Codex, OpenCode or Claude Code:
 
 > Look at what's left to do in this project and make an Amorphous list Sam and I can both work from.
 
-It reads your project, builds the list as an app and gives you a link. Only you can open it until you invite people or share it by link. Sign-in is built in.
+It reads your project, builds the list as an abstract and gives you a link. Only you can open it until you invite people or share it by link. Sign-in is built in.
 
 When something is finished, tell your agent: "I finished the login page." It ticks the job off. Sam can do the same from their own agent, or in a browser.
 
-You choose what each person can do: view the app, use it, or edit it. People who use it can also suggest changes, which wait for your OK. Only people you make editors can change the app itself.
+You choose what each person can do: view an abstract, use it, or edit it. People who use it can also suggest changes, which wait for your OK. Only people you make editors can change the abstract itself.
 
 See one OpenCode made this way, after a few follow-up requests: https://amorphous.one/pb9pfqskng
 

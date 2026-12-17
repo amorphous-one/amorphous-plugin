@@ -1,9 +1,9 @@
 ---
 name: amorphous-games-canvas-maps
-description: Rules for Amorphous apps that animate, draw on a canvas, or show a map, a game world or moving people. Use when an Amorphous app has motion, springs or physics, a requestAnimationFrame loop, a 2D canvas, pan and zoom, avatars, or chat between people who are near each other.
+description: Rules for abstracts that animate, draw on a canvas, or show a map, a game world or moving people. Use when an abstract has motion, springs or physics, a requestAnimationFrame loop, a 2D canvas, pan and zoom, avatars, or chat between people who are near each other.
 ---
 
-# Games, canvas and maps in an app
+# Games, canvas and maps in an abstract
 
 Read the reference file for the part you build. Each file is short and names its sources.
 
@@ -14,7 +14,7 @@ Read the reference file for the part you build. Each file is short and names its
 | A map or world that people pan and zoom | [references/map-controls.md](references/map-controls.md) |
 | Chat or emotes between people in a world | [references/proximity-chat.md](references/proximity-chat.md) |
 
-## Rules for every animated app
+## Rules for every animated abstract
 
 1. Motion must not depend on the frame rate. Phones, slow laptops and headless browsers run at 20 fps or less. Test with a frame time of 50 ms, not only at 60 fps.
 2. Draw static art once to an offscreen canvas. Each frame, copy it and draw only what moves.

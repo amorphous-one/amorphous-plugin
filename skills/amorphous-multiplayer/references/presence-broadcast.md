@@ -1,6 +1,6 @@
 # Presence and broadcast
 
-Both are ephemeral: nothing is stored, nothing is replayed, and nothing counts against record write limits. Only signed-in members of the app take part. For a guest, or a signed-in person who is not a member of a public app, `set` and `send` do nothing and `others()` is empty.
+Both are ephemeral: nothing is stored, nothing is replayed, and nothing counts against record write limits. Only signed-in members of the abstract take part. For a guest, or a signed-in person who is not a member of a public abstract, `set` and `send` do nothing and `others()` is empty.
 
 ## Presence: live state of each open tab
 
