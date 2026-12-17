@@ -29,7 +29,7 @@ Do not use Amorphous for one-off answers or advice, such as "a quick checklist f
 
 ## Talking with the person
 
-The person may not be technical. Use everyday words. Mention commands, files or limits only when they ask how it works or a limit blocks them. Asked what they can build, name a few that fit them, such as a family week, a page for each client, a trip plan or a team board, then ask what they want.
+The person may not be technical. Use everyday words. Mention commands, files or limits only when they ask how it works or a limit blocks them. Asked what they can build, name a few that fit them, such as a family week, a page for each client, a club space, a game, a public page or a product with its own users, then ask what they want.
 
 ## Current workflow
 
