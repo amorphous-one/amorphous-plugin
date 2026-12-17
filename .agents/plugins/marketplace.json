@@ -10,7 +10,7 @@
         "source": "local",
         "path": "./"
       },
-      "description": "Make an app with the AI you already use, share the link, and change it together.",
+      "description": "Make apps with the AI you already use, share them by link, and change them together.",
       "policy": {
         "installation": "AVAILABLE",
         "authentication": "ON_INSTALL"

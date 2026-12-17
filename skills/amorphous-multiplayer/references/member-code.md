@@ -1,6 +1,6 @@
 # Member code
 
-Run code that members write with `amorphous.members.run(file, options)`. Each member file runs in its own worker: it cannot touch the page, the network or the app's data. Pass it what it may see in `state`, and accept its changes only through the `intents` you list; check every value. Draw with its `draw` hooks and `member.draw(ctx, layer, x, y)`. If a file hangs, runs too slowly or throws, it is paused and the rest of the app keeps going; show a paused state and offer `member.restart()`.
+Run code that members write with `amorphous.members.run(file, options)`. Each member file runs in its own worker: it cannot touch the page, the network or the abstract's data. Pass it what it may see in `state`, and accept its changes only through the `intents` you list; check every value. Draw with its `draw` hooks and `member.draw(ctx, layer, x, y)`. If a file hangs, runs too slowly or throws, it is paused and the rest of the abstract keeps going; show a paused state and offer `member.restart()`.
 
 The `shared-world` starter is a full example: each lot is `plots/<lot-id>.js`.
 
@@ -43,7 +43,7 @@ export default function part(api) {
 }
 ```
 
-Without an adapter, `api` has `props`, `state` (the latest snapshot), `surface` (`{ width, height }`), `now()` and `send(type, data)`. With `adapter: 'parts/api.js'`, a file of the app that runs in the same worker turns this core into the app's own API, such as `api.wall(x, y, w, h)`.
+Without an adapter, `api` has `props`, `state` (the latest snapshot), `surface` (`{ width, height }`), `now()` and `send(type, data)`. With `adapter: 'parts/api.js'`, a file of the abstract that runs in the same worker turns this core into the abstract's own API, such as `api.wall(x, y, w, h)`.
 
 ## The handle
 
@@ -61,4 +61,4 @@ Without an adapter, `api` has `props`, `state` (the latest snapshot), `surface` 
 2. A member sees only `props` and `state`. Do not put private data or other people's records there unless everyone may see them.
 3. Reads such as "who is here" come from `state` each frame, so they are one frame old. Writes are intents applied after the frame.
 4. A file that does not answer within 750 ms, or is slow for about 45 frames, is paused. So is one that throws. Show that state and let its owner restart it.
-5. Member files can import only other files of the app. Page web fonts are not loaded in the worker; use system fonts.
+5. Member files can import only other files of the abstract. Page web fonts are not loaded in the worker; use system fonts.

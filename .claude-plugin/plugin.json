@@ -1,8 +1,8 @@
 {
   "name": "amorphous",
   "displayName": "Amorphous",
-  "description": "Make an app with the AI you already use, share the link, and change it together.",
-  "version": "0.6.4",
+  "description": "Make apps with the AI you already use, share them by link, and change them together.",
+  "version": "0.7.0",
   "license": "LicenseRef-Amorphous-All-Rights-Reserved",
   "author": {
     "name": "Amorphous",
