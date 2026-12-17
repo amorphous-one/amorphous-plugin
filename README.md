@@ -2,6 +2,8 @@
 
 Make apps with the AI you already use, share them by link, and change them together. On [Amorphous](https://amorphous.one), your AI makes apps for you, each with its own link to share. People you invite use them right away, from their own AI or just a browser. Amorphous calls these apps abstracts, and you can have many.
 
+Turn ideas into hosted, interactive apps with the AI you already use, in a chat or in a terminal. Sign-in is built in.
+
 This plugin adds the Amorphous skill and connects the remote MCP server at `https://amorphous.one/mcp`. The first time your agent uses it, you sign in to Amorphous in your browser and approve the connection. You can disconnect it at any time in Amorphous Settings.
 
 ## From your terminal
