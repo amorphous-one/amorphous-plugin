@@ -26,7 +26,7 @@ Run `gh issue list --repo <owner/repo> --state open --limit 100 --json number,ti
    - `moves`: `{ issue, column }`. A card shows in the column of its newest move, or in the first column if it has none.
    - `claims`: `{ issue }`, shown with the claimer's name.
    - `notes`: `{ issue, text }`.
-3. Call `create_app` with the files, the `issues` as `records`, a shared `guide` that names the repo, the filter, the columns and the rule "issue numbers are unique; the board is a snapshot of GitHub", and `publish: true`.
+3. Call `create_app` with the files, a `contract` that declares the fields above for each collection, the `issues` as `records`, a shared `guide` that names the repo, the filter, the columns and the rule "issue numbers are unique; the board is a snapshot of GitHub", and `publish: true`.
 
 ## 4. Share it (only after a yes)
 
