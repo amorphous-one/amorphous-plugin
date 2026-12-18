@@ -1,6 +1,6 @@
 ---
 name: amorphous-sharing
-description: Share and manage an abstract with the amorphous-cli. Use when the person asks to invite people, notify members, make an abstract public or members-only, change what its link shows in chat apps, take public submissions, archive, delete or restore an abstract, or organise library folders.
+description: Share and manage an abstract with the amorphous-cli. Use when the person asks to invite people, notify members, make an abstract public or members-only, change what its link shows in chat apps, take public submissions, archive, delete or restore an abstract, organise library folders, or install an abstract on a phone or computer, get its notifications or change its icon.
 compatibility: Needs Node.js to run amorphous-cli through npx.
 ---
 
@@ -12,7 +12,7 @@ Do these only when the person asks. Run commands as `npx --yes amorphous-cli@lat
 
 - `amorphous-cli invite <email> use` or `edit` or `view`. It emails and prints the abstract's normal link. Add `--message "<text>"` to put a note in the email, only in words the person gave you. Signing in with that email, or opening the abstract from the CLI as that person, accepts it; `list` shows pending invites.
 - `amorphous-cli join-link on` lets anyone who opens a members-only abstract's normal link join it after signing in, with use access, up to the member limit. `join-link off` stops new joins; people who joined stay. There is no separate join link. Turn it on only when the person asks, for example to share the link in a group chat.
-- `amorphous-cli notify` emails members that the published version changed. It does not publish. Do that only when they ask.
+- `amorphous-cli notify` emails members that the published version changed, and sends a notification to members who turned notifications on in the App tab. It does not publish. Do that only when they ask.
 
 ## Who can open it
 
@@ -38,3 +38,10 @@ To grant files to whoever claims something, add `"grants"` to `abstract.json`: `
 ## Library folders
 
 Use `amorphous-cli folder list` to inspect library folders, `amorphous-cli folder new --name "<name>"` to create one, and `amorphous-cli folder move <folder> --parent <id|none>` to reorganize them. Remove an empty folder with `amorphous-cli folder remove <folder>`; move its abstracts and subfolders out first.
+
+## On phones and computers
+
+People can install an abstract like an app, with its own name and icon, from the **App** tab of its Amorphous panel on the live page. The same tab turns on notifications for mentions, new versions and access changes. When someone asks how to get the abstract on their phone or computer, or how to get notified, point them there. On an iPhone they install it first, then turn notifications on.
+
+- Icon: `icon <image.png>` sets it from a PNG, JPEG or WebP (owner). A square image at least 512 pixels wide works best. Without one, the abstract shows its leading emoji or first letter on a colour.
+- Colours: `"install": { "theme_color": "#1f6feb", "background_color": "#ffffff" }` in `abstract.json` sets the installed window's title bar and launch screen. Match them to the design.

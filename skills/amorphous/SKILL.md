@@ -61,7 +61,7 @@ Read one before matching work. If your agent does not list it, `amorphous-cli in
 | --- | --- |
 | `amorphous-games-canvas-maps` | the abstract animates, draws on a canvas, or has a map or moving people |
 | `amorphous-multiplayer` | the abstract shows people live (positions, cursors, who is here), sends emotes, or runs members' code |
-| `amorphous-sharing` | the person asks to invite, let people join by link, notify, change who can open the abstract, take public submissions, archive, delete or restore it, or organise folders |
+| `amorphous-sharing` | the person asks to invite, let people join by link, notify, change who can open the abstract, take public submissions, archive, delete or restore it, organise folders, or install it on a phone or computer |
 
 ## Files
 
@@ -70,7 +70,7 @@ Edit these project files:
 - `index.html`
 - `styles.css`
 - `app.js` — an ES module; top-level `await` and `import` work
-- `abstract.json` — optional import map and allowed sites; see **Files and other sites**
+- `abstract.json` — optional import map, allowed sites and install colours; see **Files and other sites**
 - images (png, jpg, webp, avif, gif, svg) and JS modules (`.js`, `.mjs`), such as `img/logo.png`
 - `data.ndjson` — shared records, one JSON object per line
 - `private.ndjson` — records private to the signed-in person, one JSON object per line
