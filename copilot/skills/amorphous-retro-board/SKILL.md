@@ -25,7 +25,7 @@ Run `gh pr list --state merged --search "merged:>=<YYYY-MM-DD>" --limit 100 --js
    - `notes`: `{ column, text }`, one per note. Each person writes and edits their own.
    - `votes`: `{ note }`, one per vote. Count them from the rows `watch` returns, and stop a person at the agreed number by their `created_by`.
    - Drafts: a person's unsent notes are private records until they add them to the board.
-3. Call `create_app` with the files, the `shipped` records (up to 100), a shared `guide` that names the period, the columns and the vote rule, and `publish: true`.
+3. Call `create_app` with the files, a `contract` that declares the fields above for each collection, the `shipped` records (up to 100), a shared `guide` that names the period, the columns and the vote rule, and `publish: true`.
 
 ## 4. Invite the team (only after a yes)
 

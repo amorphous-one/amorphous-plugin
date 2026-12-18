@@ -72,6 +72,7 @@ Edit these project files:
 - `app.js` — an ES module; top-level `await` and `import` work
 - `abstract.json` — optional import map, allowed sites and install colours; see **Files and other sites**
 - images (png, jpg, webp, avif, gif, svg) and JS modules (`.js`, `.mjs`), such as `img/logo.png`
+- `contract.json` — each collection's fields, which the server enforces: `{"collections":{"gifts":{"bodySchema":{"type":"object","properties":{"gift":{"type":"string"}},"required":["gift"]}}}}`. Write it for every new abstract (`amorphous-cli help propose`).
 - `data.ndjson` — shared records, one JSON object per line
 - `private.ndjson` — records private to the signed-in person, one JSON object per line
 - `.amorphous.json` — CLI-managed abstract identity. Read it to identify the bound abstract; do not create or edit it. `create` and `pull` manage it.
@@ -183,7 +184,7 @@ Only do the work allowed by the person's current access. Ask the owner for a rol
 
 ### Edit and preview
 
-Edit `index.html`, `styles.css`, and `app.js` to match the person's request. Keep the design and styles inside the abstract; do not change the Amorphous host page. Prefer `amorphous-cli serve` while editing and review the rendered abstract on phone and desktop. Design with local sample data. Inspect or change live records only when the person asks; live writes happen immediately. Amorphous places its buttons over the top-right corner of every live abstract. Keep your buttons, text and inputs out of the top-right 96 × 48px at every screen width; backgrounds can run underneath. A version with a password field cannot be live on a public abstract. Keep Amorphous controls and the Report link visible and usable at phone sizes. Before you report UI work, check desktop and phone screenshots for overlaps and fix them.
+Keep the design and styles inside the abstract; do not change the Amorphous host page. Prefer `amorphous-cli serve` while editing and review the rendered abstract on phone and desktop. Design with local sample data. Change live records only when the person asks. Amorphous places its buttons over the top-right corner of every live abstract. Keep your buttons, text and inputs out of the top-right 96 × 48px at every screen width; backgrounds can run underneath. A version with a password field cannot be live on a public abstract. Keep Amorphous controls and the Report link visible and usable at phone sizes. Before you report UI work, check desktop and phone screenshots for overlaps and fix them.
 
 ## Loop
 
