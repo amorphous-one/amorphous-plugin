@@ -39,6 +39,11 @@ A board can hold live HTML that is part of the abstract: a landing page under di
 4. It is live, like a website: with the select tool, clicks, typing, links, hover and animations go to the HTML, and keys typed in it never reach the board's shortcuts. Give it a window bar above the HTML to move and select it. With any other tool (pen, note, hand, or Space held), the board takes the pointer, so people can draw and drop notes on it.
 5. Notes can pin to a part of it: on drop, take the smallest meaningful element under the note's centre (an element with an `id` or `data-section`, a section, a heading, an image or a button), store `pin: { item, sel, dx, dy }` (accept only the simple selector shapes you write: `#id`, `[data-section="…"]` and `tag:nth-of-type(n)` steps), and place the note at that element's position plus the offset whenever the board draws. Give the HTML's sections `data-section` names so pins survive edits.
 
+## Opening and welcome
+
+1. Every open starts centred on the board's content (fit everything), then fits once more when html items know their real height, unless the person has already moved the view.
+2. A board can greet people with a welcome card from a module such as `welcome.js` exporting `{ title, body, button }` (or `null`). Show it once per person and browser, keyed by the message, so a changed message shows again. Put the owner's words in it when they ask for a welcome message.
+
 ## Templates
 
 Offer starting layouts on an empty board from a data module, such as `templates.js` exporting `[{ id, name, items }]`. Items are board records without ids, positioned relative to the layout; a `key` lets an arrow name its ends with `from` and `to`. Add a template's items with one `amorphous.data.batch`, centred on the view. A template can include html items, so a board abstract can ship its own HTML and the layout that uses it.
