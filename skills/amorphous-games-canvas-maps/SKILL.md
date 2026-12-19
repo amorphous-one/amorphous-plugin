@@ -1,6 +1,6 @@
 ---
 name: amorphous-games-canvas-maps
-description: Rules for abstracts that animate, draw on a canvas, or show a map, a game world, a whiteboard or moving people. Use when an abstract has motion, springs or physics, a requestAnimationFrame loop, a 2D canvas, pan and zoom, a whiteboard or infinite canvas (including live web pages or web apps placed on it that people use, comment on and change), avatars, or chat between people who are near each other.
+description: Rules for abstracts that animate, draw on a canvas, or show a map, a game world, a whiteboard or moving people. Use when an abstract has motion, springs or physics, a requestAnimationFrame loop, a 2D canvas, pan and zoom, a whiteboard or infinite canvas (including live web pages or web apps placed on it that people use, comment on, change and later turn into abstracts of their own), avatars, or chat between people who are near each other.
 ---
 
 # Games, canvas and maps in an abstract
