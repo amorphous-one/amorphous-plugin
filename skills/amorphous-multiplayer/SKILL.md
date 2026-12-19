@@ -1,6 +1,6 @@
 ---
 name: amorphous-multiplayer
-description: Real-time multiplayer for abstracts. Use when an abstract shows other people live (positions, cursors, "typing…", who is here), sends one-off moments such as emotes or pings, or runs code that members wrote, such as a shared world where each member builds a part.
+description: Real-time multiplayer for abstracts. Use when an abstract shows other people live (positions, cursors, "typing…", who is here), sends one-off moments such as emotes or pings, lets several people edit the same things at once (a whiteboard, a shared canvas, a board of notes), or runs code that members wrote, such as a shared world where each member builds a part.
 ---
 
 # Multiplayer in an abstract
@@ -12,6 +12,7 @@ Choose the right channel for each kind of state. Then read the reference for it.
 | Positions, cursors, "typing…", who is looking at what | `amorphous.presence` | [references/presence-broadcast.md](references/presence-broadcast.md) |
 | One-off moments: emotes, pings, sounds | `amorphous.broadcast` | [references/presence-broadcast.md](references/presence-broadcast.md) |
 | Anything that must still be there after a reload: claims, chat history, scores, saved places | records (`amorphous.data`) | the Bridge section of the Amorphous skill or build guide |
+| Things everyone moves and edits together: notes, shapes, cards on a board | records with `update`, `batch` and `files` | [references/shared-boards.md](references/shared-boards.md) |
 | Code that members write for their own part of the abstract | member code | [references/member-code.md](references/member-code.md) |
 
 ## Rules

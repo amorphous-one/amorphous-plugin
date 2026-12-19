@@ -11,6 +11,7 @@ Do these only when the person asks. Run commands as `npx --yes amorphous-cli@lat
 ## Invite and notify
 
 - `amorphous-cli invite <email> use` or `edit` or `view`. It emails and prints the abstract's normal link. Add `--message "<text>"` to put a note in the email, only in words the person gave you. Signing in with that email, or opening the abstract from the CLI as that person, accepts it; `list` shows pending invites.
+- The owner can give one member a custom set of abilities (**Custom** in the person's role menu in Sharing), for example someone who can use the abstract and also invite people or change members. That member invites and manages people only with roles whose abilities they hold, never themselves or the owner. `invite` works for them as for the owner.
 - `amorphous-cli join-link on` lets anyone who opens a members-only abstract's normal link join it after signing in, with use access, up to the member limit. `join-link off` stops new joins; people who joined stay. There is no separate join link. Turn it on only when the person asks, for example to share the link in a group chat.
 - `amorphous-cli notify` emails members that the published version changed, and sends a notification to members who turned notifications on in the App tab. It does not publish. Do that only when they ask.
 

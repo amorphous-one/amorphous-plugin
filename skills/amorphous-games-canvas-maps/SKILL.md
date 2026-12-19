@@ -1,6 +1,6 @@
 ---
 name: amorphous-games-canvas-maps
-description: Rules for abstracts that animate, draw on a canvas, or show a map, a game world or moving people. Use when an abstract has motion, springs or physics, a requestAnimationFrame loop, a 2D canvas, pan and zoom, avatars, or chat between people who are near each other.
+description: Rules for abstracts that animate, draw on a canvas, or show a map, a game world, a whiteboard or moving people. Use when an abstract has motion, springs or physics, a requestAnimationFrame loop, a 2D canvas, pan and zoom, a whiteboard, avatars, or chat between people who are near each other.
 ---
 
 # Games, canvas and maps in an abstract
@@ -13,6 +13,7 @@ Read the reference file for the part you build. Each file is short and names its
 | A canvas that draws every frame | [references/canvas.md](references/canvas.md) |
 | A map or world that people pan and zoom | [references/map-controls.md](references/map-controls.md) |
 | Chat or emotes between people in a world | [references/proximity-chat.md](references/proximity-chat.md) |
+| A whiteboard or canvas people edit together | [references/whiteboard-ui.md](references/whiteboard-ui.md), then `amorphous-multiplayer` for saving |
 
 ## Rules for every animated abstract
 
