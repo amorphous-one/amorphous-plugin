@@ -166,7 +166,7 @@ For an existing abstract, run `amorphous-cli list --view all` or `search <words>
 | New, empty folder; owner/editor needs source or records | Find it with `amorphous-cli search <words>` or `amorphous-cli list --view all`, then run `amorphous-cli pull <id-or-name>` | Run `amorphous-cli context` once. |
 | View/use member needs guides, live data, or live interaction | `amorphous-cli context <id-or-name>` | Run `amorphous-cli actions <id-or-name>` to see the data actions and limits their access allows, then `amorphous-cli invoke <action> <id-or-name> --input '<json>'`. Run `amorphous-cli open <id-or-name> --live` for its short link. |
 | Unbound folder already contains files | Stop; preserve its files | Choose a new, empty folder or ask which project folder to use. |
-| New abstract | `amorphous-cli create --name "..." [--starter <id>]` | `starters` lists the ids: blank, personal-tracker, household-list, public-signup, board, team-tasks, landing, shared-world. Fields: `--options <file>`. Then edit the files. |
+| New abstract | `amorphous-cli create --name "..." [--starter <id>]` | `starters` lists the ids: blank, personal-tracker, household-list, public-signup, board, whiteboard, team-tasks, landing, shared-world. Fields: `--options <file>`. Then edit the files. |
 
 `pull <id-or-name>` binds an empty folder and downloads source and records; then run `context`. `context <id>` loads guide files without binding an empty folder. To refresh a bound folder, run `pull` with no ID; `context` does not fetch source or records.
 
