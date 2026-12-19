@@ -59,7 +59,7 @@ Read one before matching work. If your agent does not list it, `amorphous-cli in
 
 | Skill | Read when |
 | --- | --- |
-| `amorphous-games-canvas-maps` | the abstract animates, draws on a canvas, or has a map or moving people |
+| `amorphous-games-canvas-maps` | the abstract animates, draws, or has a map, moving people or a whiteboard |
 | `amorphous-multiplayer` | the abstract shows people live (positions, cursors, who is here), sends emotes, or runs members' code |
 | `amorphous-sharing` | the person asks to invite, let people join by link, notify, change who can open the abstract, take public submissions, archive, delete or restore it, organise folders, or install it on a phone or computer |
 
