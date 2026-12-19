@@ -1,5 +1,7 @@
 # Whiteboard controls and layout
 
+For a new whiteboard, start from the `whiteboard` starter (it has all of this, the rules for shared editing, live HTML items and templates) and change it; build one from scratch only when the person wants something different.
+
 What a whiteboard needs to feel finished, on a computer and on a phone. Pan and zoom follow [map-controls.md](map-controls.md). These values come from a working board, revised after two rounds of outside design review against FigJam, tldraw and Miro (2026-12-19).
 
 ## Layout
