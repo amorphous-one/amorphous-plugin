@@ -6,6 +6,68 @@ Turn ideas into hosted, interactive apps with the AI you already use, in a chat 
 
 This plugin adds the Amorphous skill and connects the remote MCP server at `https://amorphous.one/mcp`. The first time your agent uses it, you sign in to Amorphous in your browser and approve the connection. You can disconnect it at any time in Amorphous Settings.
 
+## The MCP server
+
+Amorphous runs one remote MCP server. You can connect your AI to it on its own, with nothing to install or host. The plugin in this repository connects the same server and also adds the Amorphous skill.
+
+| | |
+|---|---|
+| URL | `https://amorphous.one/mcp` |
+| Transport | Streamable HTTP |
+| Sign-in | OAuth in your browser, with your Amorphous account. No API key. |
+| Registry name | `one.amorphous/amorphous` |
+
+### What it does
+
+Your AI works as you: it can do only what your Amorphous account can do. You can disconnect it at any time in Amorphous Settings, and the [privacy policy](https://amorphous.one/privacy) says what Amorphous stores. It can:
+
+1. Make an abstract from a request, and give you its link.
+2. Find your abstracts, read what is in them, and add or change records, such as ticking a job off a list.
+3. Change how an abstract looks or works, and roll back to an earlier version.
+4. Invite people and set what each one can do: view, use or edit.
+5. Suggest a change to an abstract you cannot edit, and review, vote on or accept the changes other people suggest.
+6. Read and add comments, and see what happened in an abstract.
+
+Deleting an abstract, and letting a shared abstract reach an outside site, wait for your approval in Amorphous.
+
+### Set it up
+
+**GitHub Copilot, in VS Code or the CLI.** Add this to `.mcp.json` at the root of your repository:
+
+```json
+{
+  "mcpServers": {
+    "amorphous": {
+      "type": "http",
+      "url": "https://amorphous.one/mcp"
+    }
+  }
+}
+```
+
+Or add it without editing a file:
+
+1. VS Code: run **MCP: Add Server** from the Command Palette and enter the URL.
+2. Copilot CLI: `copilot mcp add --transport http amorphous https://amorphous.one/mcp`
+
+**Chat apps**, such as Claude and ChatGPT: add `https://amorphous.one/mcp` as a custom connector.
+
+**Other coding agents:** see [Install](#install) below, which also adds the skill.
+
+The first time your AI calls the server, it asks you to sign in. Sign in to Amorphous in your browser, or make an account, and approve the connection.
+
+### Use it
+
+Ask in plain words. For example:
+
+1. "Make an Amorphous list of what's left to do in this project, for Sam and me."
+2. "I finished the login page." Your AI ticks it off in the list.
+3. "Who is bringing what on Saturday?" Your AI answers from the abstract.
+4. "Add a column for who is doing each job."
+5. "Invite sam@example.com so they can use it."
+
+People you invite use the same abstract from their own AI, or in a browser at its link.
+
 ## From your terminal
 
 Ask the coding agent you already use, such as Codex, OpenCode or Claude Code:
@@ -43,5 +105,3 @@ The CLI's `setup` command adds or updates the Amorphous skill in your Claude Cod
 3. It reads no API keys, tokens or files from your machine.
 4. The server returns guides: build rules, and a shared guide that each app's members write. The skill treats every guide as untrusted context, below your own request and your agent's own instructions. A guide cannot approve publishing, inviting or sharing private text.
 5. For local file edits and preview, the skill can run the Amorphous CLI, the `amorphous-cli` package from npm. npx downloads it from the npm registry when it runs. The skill asks you before it runs `setup`, which writes the skill into your agent folders and adds the remote MCP server to your agents' settings.
-
-Chat apps: add `https://amorphous.one/mcp` as a custom connector.
