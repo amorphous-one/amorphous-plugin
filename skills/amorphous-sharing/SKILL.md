@@ -21,6 +21,8 @@ Do these only when the person asks. Run commands as `npx --yes amorphous-cli@lat
 
 Link previews: a public abstract's link shows its name, description and picture in chat apps. A members-only abstract's link shows its name and description by default. When you make an abstract members-only or first invite people, tell the person once that its name shows in link previews, and offer `amorphous-cli link-preview off`. Chat apps may keep an old preview for a while.
 
+Search engines are asked to leave every abstract out. When the owner wants a public abstract to be found in search, run `amorphous-cli link-preview --search on`. It lists the name and description, so write a clear description first (`link-preview --description`).
+
 Honor public submission requests when they fit the abstract. Use a dedicated form action with only the requested fields, appropriate validation, and a clear review path; do not expose the shared collection or accept arbitrary records from the public. Use member access when people need to browse and update shared records together.
 
 Member tiers, scores, and roles inside an abstract are records on that abstract.
