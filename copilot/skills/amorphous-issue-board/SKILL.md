@@ -34,7 +34,7 @@ Ask who should get the board and whether they may move cards (use) or only look 
 
 ## 5. Refresh later
 
-When the person asks to refresh, read the issues again, read the board's `issues` with `read_app_data` (`records.query`), and add only the issue numbers that are missing, with `change_app_data` in calls of up to 50 changes. Leave the team's moves, claims and notes alone. List issues that were closed since and ask before removing their cards.
+When the person asks to refresh, read the issues again, read the board's `issues` with `read_app_records`, and add only the issue numbers that are missing, with `add_app_records` in calls of up to 50 records. Leave the team's moves, claims and notes alone. List issues that were closed since and ask before removing their cards.
 
 ## Do not
 

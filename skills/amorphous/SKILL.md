@@ -90,7 +90,7 @@ A running abstract provides `amorphous`. Import it at the top of `app.js` with `
 - `const me = await amorphous.me()` — `{ id, name, role, abilities }`, or `null` for a guest. Show actions by `abilities` (`add_entries`, `edit_any_entries`…), not `role`
 - `amorphous.names(ids)` — `{ names: { [id]: name } }`
 - `collection` is any lowercase name, like `cards`; default `default`. Use one per kind of record (`avatars`, `chat`, `claims`), so a change to one kind does not reload the others.
-- `amorphous.data.find({ collection, where })` — records as flat rows: your fields plus `id` and `revision`, so read `row.text`. MCP `read_app_data` and CLI `invoke` nest your fields under `body`.
+- `amorphous.data.find({ collection, where })` — records as flat rows: your fields plus `id` and `revision`, so read `row.text`. MCP `read_app_records` and CLI `invoke` nest your fields under `body`.
 - `where: { kind: 'chat', done: false }` in `find`, `watch`, `count` and `sum` keeps records whose fields equal those values (an array value matches arrays containing those items). Up to 10 fields.
 - `amorphous.data.watch(onChange, { collection, where, due })` — calls `onChange(rows, change)` after the first load and each change (about 1 s live, 5 s polling). `change.reason` is `initial`, `change`, `resync`, `due` or `error`. Show loading until the first call; if `change.loaded` is false, show the error. Returns a stop function.
 - `amorphous.data.insert(row, { collection, visibility })` — add a record; `visibility: 'private'` keeps it to its writer
@@ -202,4 +202,4 @@ When a CLI message suggests another `amorphous-cli` command, check that it is th
 
 ## MCP connector
 
-Hosts can connect Amorphous's remote MCP server at `https://amorphous.one/mcp`. It signs in as the person and offers `list_apps`, `open_app`, `get_app`, `save_app` (source, libraries, sites, images, publish), `read_app_data` and `change_app_data` (take the abstract by name), versions and suggested changes, and delete and restore. `open_app` and `save_app` with publish return the short `link`. Use the CLI for local files and preview. Use write tools only when the person asked for that change.
+Hosts can connect Amorphous's remote MCP server at `https://amorphous.one/mcp`. It signs in as the person and offers `list_apps`, `open_app`, `get_app`, `save_app` (source, libraries, sites, images, publish), `read_app_records`, `add_app_records`, `update_app_records` and `delete_app_records` (take the abstract by name), versions and suggested changes, and delete and restore. `open_app` and `save_app` with publish return the short `link`. Use the CLI for local files and preview. Use write tools only when the person asked for that change.

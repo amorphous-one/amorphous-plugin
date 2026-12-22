@@ -35,6 +35,6 @@ Ask who should join, then call `invite_people` with `use` access so they can add
 
 When the person says the retro is over:
 
-1. Read `notes` and `votes` with `read_app_data` (`records.query`). Count at most the agreed number of votes per `created_by`, because the limit in the page does not stop an agent that writes records directly.
+1. Read `notes` and `votes` with `read_app_records`. Count at most the agreed number of votes per `created_by`, because the limit in the page does not stop an agent that writes records directly.
 2. Show the top three notes in each column and the actions, with an owner where one was named. Leave out who wrote each note.
 3. Ask before writing anything to the repo. After a yes, write `docs/retros/<YYYY-MM-DD>.md` with the summary and actions, and offer one GitHub issue per action with `gh issue create`, each after its own yes.
