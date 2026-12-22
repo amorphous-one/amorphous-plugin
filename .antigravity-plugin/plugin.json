@@ -2,7 +2,7 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "amorphous",
   "displayName": "Amorphous",
-  "version": "0.8.10",
+  "version": "0.8.11",
   "description": "Make apps with the AI you already use, share them by link, and change them together.",
   "logo": "assets/amorphous-icon.png",
   "suggestedPrompts": [
