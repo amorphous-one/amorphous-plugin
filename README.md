@@ -11,8 +11,8 @@ This plugin teaches Claude how to use the Amorphous connector. [Amorphous](https
 
 ## The server's tools
 
-1. Read only: `list_apps`, `open_app`, `get_app`, `get_app_activity`, `get_approval`, `get_build_guide`, `read_app_data`.
-2. Writes: `create_app`, `save_app`, `change_app_data`, `add_comment`, `invite_people`, `update_app_settings`, `update_version`, `save_guide`, `preview_change`, `propose_change`, `review_change`, `vote_change`, `delete_app`, `restore_app`.
+1. Read only: `list_apps`, `open_app`, `get_app`, `get_app_activity`, `get_approval`, `get_build_guide`, `read_app_records`.
+2. Writes: `create_app`, `save_app`, `add_app_records`, `update_app_records`, `delete_app_records`, `add_comment`, `invite_people`, `update_app_settings`, `update_version`, `save_guide`, `preview_change`, `propose_change`, `review_change`, `vote_change`, `delete_app`, `restore_app`.
 3. Changes other people would see, and deletions, can wait for your approval in Amorphous before they run.
 
 ## Use
