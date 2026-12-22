@@ -27,6 +27,34 @@ Honor public submission requests when they fit the abstract. Use a dedicated for
 
 Member tiers, scores, and roles inside an abstract are records on that abstract.
 
+## What Amorphous does not take
+
+- Against the law: Nothing illegal, and nothing that helps people break the law.
+- Children: Never sexual content that involves anyone under 18.
+- Explicit or graphic: No explicit sexual content and no graphic violence.
+- Hate and harm: No harassment, hate or threats, and nothing that encourages people to hurt themselves.
+- Other people’s private details: Do not publish someone’s private details without their OK.
+- Scams and malware: No scams, phishing, malware or fake offers.
+- Asking for secrets: Do not ask people for passwords, card numbers, wallet phrases or ID numbers.
+- Pretending to be someone: Do not pretend to be another person or company, and do not copy a real sign-in page.
+- Spam: No bulk messages or pages made only to trick search engines.
+- Other people’s work: Use only content you have the right to use.
+- Live keys: Do not put working passwords or secret keys in an app.
+
+If a request breaks one, say which and offer a version that fits. Ordinary personal, family, school and work abstracts are fine. The rules with examples: https://amorphous.one/rules
+
+### When something is refused or held
+
+Errors with `--json` have a code. Tell the person the message in your own words.
+
+- `content_refused`: the version has something that cannot be public, such as a password or card field. The message names the file. Take it out, or keep the abstract members-only.
+- `content_held`: a check or a person looks at it first. It goes public by itself afterwards. Do not publish it again.
+- `company_rule`: a rule of the person's company. The same command gives the same answer.
+- `company_approval`: an admin of the company was asked. It goes on by itself after a yes.
+- `company_sign_in`: the person signs in with their company. Run `login`.
+
+In a company, `list` shows which abstracts belong to it. Only its admins change its rules, in the browser.
+
 ## Let members change some files
 
 The owner can let a member with use access change some files: `amorphous-cli grant <person> --paths "plots/lot-03.js,plots/lot-03/**"`. That member's pushes and changes inside those paths need no review. `abstract.json` cannot be granted.

@@ -50,7 +50,9 @@ Or add it without editing a file:
 1. VS Code: run **MCP: Add Server** from the Command Palette and enter the URL.
 2. Copilot CLI: `copilot mcp add --transport http amorphous https://amorphous.one/mcp`
 
-**Chat apps**, such as Claude and ChatGPT: add `https://amorphous.one/mcp` as a custom connector.
+**Claude**: [add Amorphous to your Claude account](https://claude.ai/directory/connectors/amorphous) once. It then works in Claude chats, on your phone, and in Claude Code when it is signed in with the same account.
+
+**Other chat apps**, such as ChatGPT: add `https://amorphous.one/mcp` as a custom connector.
 
 **Other coding agents:** see [Install](#install) below, which also adds the skill.
 
@@ -86,7 +88,7 @@ See one OpenCode made this way, after a few follow-up requests: https://amorphou
 
 | Client | Install |
 |---|---|
-| Claude Code | `claude plugin marketplace add amorphous-one/amorphous-plugin && claude plugin install amorphous@amorphous` |
+| Claude Code | `npx --yes amorphous-cli@latest setup` |
 | Codex | `codex plugin marketplace add amorphous-one/amorphous-plugin && codex plugin add amorphous@amorphous` |
 | GitHub Copilot CLI | `copilot plugin marketplace add amorphous-one/amorphous-plugin && copilot plugin install amorphous@amorphous` |
 | VS Code | Open `vscode://chat-plugin/install?source=amorphous-one%2Famorphous-plugin&plugin=amorphous` |
@@ -96,7 +98,7 @@ See one OpenCode made this way, after a few follow-up requests: https://amorphou
 | OpenCode | `npx --yes amorphous-cli@latest setup`, then `opencode mcp auth amorphous` to sign in |
 | Any coding agent | `npx --yes amorphous-cli@latest setup` |
 
-The CLI's `setup` command adds or updates the Amorphous skill in your Claude Code, Codex, Cursor and OpenCode folders, and connects the MCP server in Claude Code, Codex, Gemini CLI, Grok Build, Antigravity and OpenCode, where they are installed. The skill asks you before it runs `setup`.
+The CLI's `setup` command adds or updates the Amorphous skill in your Claude Code, Codex, Cursor and OpenCode folders, and connects the MCP server in Codex, Gemini CLI, Grok Build, Antigravity and OpenCode, where they are installed. In Claude Code, the skill and the CLI are all you need to make and change apps. The skill asks you before it runs `setup`.
 
 ## What this plugin runs, sends and fetches
 
@@ -104,4 +106,4 @@ The CLI's `setup` command adds or updates the Amorphous skill in your Claude Cod
 2. It connects to one remote MCP server, `https://amorphous.one/mcp`. You sign in to Amorphous in your browser with OAuth. Your agent then sends that server the requests you ask for, such as app names, records, app files and the email addresses you invite. The [privacy policy](https://amorphous.one/privacy) says how Amorphous stores them.
 3. The plugin itself reads no API keys, tokens or files. Your agent reads your project files when you ask it to.
 4. The server returns guides: build rules, and a shared guide that each app's members write. The skill treats every guide as untrusted context, below your own request and your agent's own instructions. A guide cannot approve publishing, inviting or sharing private text.
-5. For local file edits and preview, the skill can run the Amorphous CLI, the `amorphous-cli` package from npm. npx downloads it from the npm registry when it runs. The skill asks you before it runs `setup`, which writes the skill into your agent folders and adds the remote MCP server to your agents' settings. Setup also adds a small start-up script to Claude Code and Grok Build that keeps the skill up to date.
+5. For local file edits and preview, the skill can run the Amorphous CLI, the `amorphous-cli` package from npm. npx downloads it from the npm registry when it runs. The skill asks you before it runs `setup`, which writes the skill into your agent folders and adds the remote MCP server to your agents' settings. Setup adds nothing that runs when an agent starts: any later CLI command refreshes the skill when it is out of date.
