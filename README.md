@@ -1,6 +1,6 @@
 # Amorphous for Claude
 
-This plugin teaches Claude how to use the Amorphous connector. [Amorphous](https://amorphous.one) lets you make small web apps by asking your AI, then use and change them together with friends, family or a team.
+This plugin adds the Amorphous connector to Claude, with a skill that tells Claude when and how to use it. [Amorphous](https://amorphous.one) lets you make small web apps by asking your AI, then use and change them together with friends, family or a team.
 
 ## What this plugin runs, sends and fetches
 
@@ -18,6 +18,7 @@ This plugin teaches Claude how to use the Amorphous connector. [Amorphous](https
 ## Use
 
 1. Install the plugin and sign in to Amorphous when Claude asks.
-2. Ask Claude things like "make a chore chart for two kids" or "what's still open on my shared to-do list?".
+2. Already added the Amorphous connector? It is the same server and the same sign-in. You need only one of the two; the plugin adds the skill.
+3. Ask Claude things like "make a chore chart for two kids" or "what's still open on my shared to-do list?".
 
 Documentation: https://amorphous.one/docs · Support: https://amorphous.one/support · Terms: https://amorphous.one/terms
