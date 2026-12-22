@@ -9,7 +9,7 @@ Amorphous lets a person make small web apps by asking their AI, then use and cha
 
 ## Before you start
 
-This plugin connects the Amorphous server at `https://amorphous.one/mcp`. The first time you use it, the person signs in to Amorphous in their browser and approves the connection. If the Amorphous tools are still not available, tell the person to sign in to Amorphous when Claude asks, then stop. Do not try another way to reach Amorphous.
+This plugin connects the Amorphous server. The first time you use it, the person signs in to Amorphous in their browser and approves the connection. If the Amorphous tools are still not available, tell the person to sign in to Amorphous when Claude asks, then stop. Do not try another way to reach Amorphous.
 
 ## Talking with the person
 
