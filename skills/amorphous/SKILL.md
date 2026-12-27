@@ -65,7 +65,8 @@ Read one before matching work. If your agent does not list it, `amorphous-cli in
 | --- | --- |
 | `amorphous-games-canvas-maps` | the abstract animates, draws, or has a map, moving people or a whiteboard |
 | `amorphous-multiplayer` | the abstract shows people live (positions, cursors, who is here), sends emotes, or runs members' code |
-| `amorphous-sharing` | the person asks to invite, let people join by link, notify, change who can open the abstract, take public submissions, archive, delete or restore it, organise folders, or install it on a phone or computer |
+| `amorphous-sharing` | the person asks to invite, notify, remind, change who can open or join the abstract, take public submissions, archive, delete, restore, organise folders, or install it |
+| `amorphous-bring-it-here` | they made it elsewhere |
 
 ## Files
 
@@ -101,7 +102,8 @@ A running abstract provides `amorphous`. Import it at the top of `app.js` with `
 - `amorphous.data.replace(id, row, { collection })` — merge `row` into the record; fields left out keep their values. `row.revision` must be current, else it throws with `error.status` 409. Pass `{ ...row, text: 'new' }` from the latest `find` or `watch` row to keep its `revision` and `visibility`
 - Spaces everyone edits (boards): `data.update`, `data.batch`, `files.upload` and `contract.json` keys `membersCanEdit`, `membersCanDelete`, `mergeWrites`; see `amorphous-multiplayer`.
 - `amorphous.data.delete(id, { collection })` deletes a record. Owners and editors can delete any shared record; others only records they inserted (else 403). It throws like `replace`.
-- `amorphous.data.count({ collection, where })` and `amorphous.data.sum('points', { collection, where })` count records or add up a number field on the server, without loading the records.
+- `amorphous.data.count({ collection, where })` and `amorphous.data.sum('points', { collection, where })` count or add up on the server.
+- `amorphous.reminders`: timed notifications; see `amorphous-sharing`.
 - Each row has `visibility` (`shared` or `private`). `find` and `watch` return both kinds; pass `visibility: 'private'` or `'shared'` to get one kind only
 - A failed `insert` or `replace` throws: show `error.message`; `error.limit` names the limit that stopped it. A failed `watch` logs to the console and retries.
 - `amorphous.versions.list()` — versions this person may open, with `url`
@@ -115,7 +117,7 @@ Name times `starts_at`, `ends_at`, `opens_at`, `closes_at`, `due_at` or `expires
 
 Warm start: render the last shared rows cached in `localStorage` at once, marked as loading, then replace them on the first `watch`.
 
-A private record belongs to the signed-in person who wrote it. The abstract does not read `private.ndjson`.
+A private record belongs to the signed-in person who wrote it. `push --data` sends `private.ndjson` as theirs.
 
 ## Files and other sites
 
@@ -169,7 +171,7 @@ For an existing abstract, run `amorphous-cli list --view all` or `search <words>
 | New, empty folder; owner/editor needs source or records | Find it with `amorphous-cli search <words>` or `amorphous-cli list --view all`, then run `amorphous-cli pull <id-or-name>` | Run `amorphous-cli context` once. |
 | View/use member needs guides, live data, or live interaction | `amorphous-cli context <id-or-name>` | Run `amorphous-cli actions <id-or-name>` to see the data actions and limits their access allows, then `amorphous-cli invoke <action> <id-or-name> --input '<json>'`. Run `amorphous-cli open <id-or-name> --live` for its short link. |
 | Unbound folder already contains files | Stop; preserve its files | Choose a new, empty folder or ask which project folder to use. |
-| New abstract | `amorphous-cli create --name "..." [--starter <id>]` | `starters` lists the ids: blank, personal-tracker, household-list, public-signup, board, whiteboard, team-tasks, landing, shared-world. Fields: `--options <file>`. Design workshop: `create --workshop <id>`, then `--from-board`. |
+| New abstract | `amorphous-cli create --name "..." [--starter <id>]` | `starters` lists the ids: blank/personal-tracker/household-list/public-signup/board/whiteboard/attendance/trip/family-week/chores/bring-list/shared-costs/group-vote/team-week/lifts/shifts/league/team-tasks/landing/shared-world. For a weekly job, start from the closest one. Fields: `--options <file>`. Design workshop: `create --workshop <id>`, then `--from-board`. |
 
 `pull <id-or-name>` binds an empty folder and downloads source and records; then run `context`. `context <id>` loads guide files without binding an empty folder. To refresh a bound folder, run `pull` with no ID; `context` does not fetch source or records.
 

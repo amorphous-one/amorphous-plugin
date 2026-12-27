@@ -12,7 +12,7 @@ Do these only when the person asks. Run commands as `npx --yes amorphous-cli@lat
 
 - `amorphous-cli invite <email> use` or `edit` or `view`. It emails and prints the abstract's normal link. Add `--message "<text>"` to put a note in the email, only in words the person gave you. Signing in with that email, or opening the abstract from the CLI as that person, accepts it; `list` shows pending invites.
 - The owner can give one member a custom set of abilities (**Custom** in the person's role menu in Sharing), for example someone who can use the abstract and also invite people or change members. That member invites and manages people only with roles whose abilities they hold, never themselves or the owner. `invite` works for them as for the owner.
-- `amorphous-cli join-link on` lets anyone who opens a members-only abstract's normal link join it after signing in, with use access, up to the member limit. `join-link off` stops new joins; people who joined stay. There is no separate join link. Turn it on only when the person asks, for example to share the link in a group chat.
+- `amorphous-cli join-link on` lets anyone who opens a members-only abstract's normal link join it after signing in, with use access, up to the member limit. `join-link off` stops new joins; people who joined stay. There is no separate join link. Turn it on only when the person asks, for example to share the link in a group chat. `join-link on --names on` lets people join with only a name, and `--names off` ends that. Nobody checks the name, so say first that anyone who gets the link can join as anyone, and do not use it for anything private.
 - `amorphous-cli notify` emails members that the published version changed, and sends a notification to members who turned notifications on in the App tab. It does not publish. Do that only when they ask.
 
 ## Who can open it
@@ -73,6 +73,14 @@ Use `amorphous-cli folder list` to inspect library folders, `amorphous-cli folde
 ## On phones and computers
 
 People can install an abstract like an app, with its own name and icon, from the **App** tab of its Amorphous panel on the live page. The same tab turns on notifications for mentions, new versions and access changes. When someone asks how to get the abstract on their phone or computer, or how to get notified, point them there. On an iPhone they install it first, then turn notifications on.
+
+An abstract can remind people at a time they choose. In `app.js`: `await amorphous.reminders.set({ key: 'practice', text: 'Practice at 18:00', at: '2027-03-01T17:00', repeat: 'weekly' })`.
+
+- `key` names the reminder: setting it again changes it. `at` is a local time or a `Date`; it keeps its local hour when the clocks change. `repeat` is `'daily'`, `'weekly'` or left out.
+- `for: 'everyone'` reaches every member and shows who set it. Only the owner and editors can set one, and only from a button that says so. Everyone else sets reminders for themselves.
+- `amorphous.reminders.list()` gives `{ reminders, notificationsOn }`. When `notificationsOn` is false, say that they turn on notifications in the **App** tab of the Amorphous panel, else nothing arrives.
+- `amorphous.reminders.remove(key)` ends one. Reminders do not work for visitors who are not members, or in the preview.
+- For a list that starts fresh each week, do not delete last week's records. Save the week's first day in a field (`week: '2027-03-01'`) and show the records of the current week, so earlier weeks stay readable.
 
 - Icon: `icon <image.png>` sets it from a PNG, JPEG or WebP (owner). A square image at least 512 pixels wide works best. Without one, the abstract shows its leading emoji or first letter on a colour.
 - Colours: `"install": { "theme_color": "#1f6feb", "background_color": "#ffffff" }` in `abstract.json` sets the installed window's title bar and launch screen. Match them to the design.
